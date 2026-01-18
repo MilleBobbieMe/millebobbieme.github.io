@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rituals | Fusion Spa & Resort</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Montserrat:wght@100;200;300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #c5a059;
+            --dark: #121212;
+            --cream: #faf9f6;
+            --stone: #7a7a7a;
+            --soft-gold: #f4ece1;
+        }
+
+        body {
+            background-color: var(--cream);
+            color: var(--dark);
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+            margin: 0;
+        }
+
+        h1, h2, h3, .serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        /* Smooth reveal animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .ritual-card {
+            background: white;
+            transition: all 0.6s ease;
+            border: 1px solid rgba(197, 160, 89, 0.1);
+            height: 100%;
+        }
+
+        .ritual-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.03);
+        }
+
+        .step-tag {
+            font-size: 9px;
+            letter-spacing: 0.1em;
+            padding: 4px 10px;
+            border-radius: 20px;
+            background: var(--soft-gold);
+            color: var(--gold);
+            text-transform: uppercase;
+            font-weight: 400;
+            display: inline-block;
+        }
+
+        /* Specialized scrollbar */
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-track { background: var(--cream); }
+        ::-webkit-scrollbar-thumb { background: var(--gold); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Simple Brand Header -->
+    <nav class="fixed w-full z-50 px-6 py-4 md:px-8 md:py-6 flex justify-between items-center bg-white/80 backdrop-blur-md border-b border-gold/10">
+        <div class="flex flex-col items-start leading-none">
+            <span class="text-lg md:text-xl tracking-[0.4em] font-light">FUSION</span>
+            <span class="text-[7px] md:text-[8px] tracking-[0.5em] text-amber-600 mt-1 uppercase">Spa & Resort</span>
+        </div>
+        <div>
+            <a href="https://fusionspa.try.be/" target="_blank" class="bg-stone-900 text-white px-4 py-2 md:px-6 md:py-2.5 text-[8px] md:text-[9px] uppercase tracking-[0.2em] hover:bg-amber-600 transition-colors">Book & Info</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-[90vh] flex items-center justify-center overflow-hidden bg-stone-900">
+        <div class="absolute inset-0 bg-black/40 z-10"></div>
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=2000" alt="Spa Atmosphere" class="absolute inset-0 w-full h-full object-cover opacity-70">
+        <div class="relative z-20 text-center text-white space-y-8 px-6">
+            <div class="reveal">
+                <h1 class="text-4xl md:text-7xl font-extralight mb-6 tracking-wide">Fusion Spa & Resort | Luxury Wellness Rituals</h1>
+                <p class="max-w-3xl mx-auto text-sm md:text-lg font-light leading-relaxed opacity-90">
+                    Discover an elevated collection of holistic spa experiences inspired by revered bathing traditions from around the world. At Fusion Spa & Resort, heat, cold, and restorative therapies are intentionally curated to restore balance, awaken the senses, and nurture the mind, body, and soul.
+                </p>
+            </div>
+            <div class="reveal" style="transition-delay: 300ms;">
+                <a href="#rituals" class="inline-block mt-4 px-12 py-4 border border-white/50 text-white text-[10px] uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-700">Explore The Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Rituals Grid -->
+    <section id="rituals" class="py-24 md:py-32 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16 md:mb-24 reveal">
+            <span class="text-amber-600 text-[10px] uppercase tracking-[0.4em] block mb-4">The Selection</span>
+            <h2 class="text-4xl md:text-5xl font-light italic">Our Signature Rituals</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Ritual 1: Fusion Flow Reset -->
+            <div class="ritual-card p-8 md:p-10 reveal flex flex-col justify-between" style="transition-delay: 100ms;">
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-light mb-1">Fusion Flow Reset</h3>
+                        <p class="text-amber-600 text-[9px] uppercase tracking-widest">Stress Relief & Mental Clarity</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="step-tag">Aroma Steam</span>
+                        <span class="step-tag">Finnish Sauna</span>
+                        <span class="step-tag">Snow Room</span>
+                        <span class="step-tag">Heated Stone Bed</span>
+                    </div>
+                    <p class="text-stone-500 text-sm italic font-light leading-relaxed">Move slowly. Breathe deeply. Allow stillness to complete the reset.</p>
+                </div>
+            </div>
+
+            <!-- Ritual 2: Global Heat Journey -->
+            <div class="ritual-card p-8 md:p-10 reveal flex flex-col justify-between" style="transition-delay: 200ms;">
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-light mb-1">Global Heat Journey</h3>
+                        <p class="text-amber-600 text-[9px] uppercase tracking-widest">Global Traditions</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="step-tag">Hammam</span>
+                        <span class="step-tag">Banya</span>
+                        <span class="step-tag">Finnish Sauna</span>
+                        <span class="step-tag">Cold Pool</span>
+                        <span class="step-tag">Salt Room</span>
+                    </div>
+                    <p class="text-stone-500 text-sm italic font-light leading-relaxed">Heat builds progressively. Cool only when the body feels ready.</p>
+                </div>
+            </div>
+
+            <!-- Ritual 3: Infrared Restoration -->
+            <div class="ritual-card p-8 md:p-10 reveal flex flex-col justify-between" style="transition-delay: 300ms;">
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-light mb-1">Infrared Restoration</h3>
+                        <p class="text-amber-600 text-[9px] uppercase tracking-widest">Gentle Recovery</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="step-tag">Infrared Sauna</span>
+                        <span class="step-tag">Cool Shower</span>
+                        <span class="step-tag">Heated Stone Bed</span>
+                    </div>
+                    <p class="text-stone-500 text-sm italic font-light leading-relaxed">Slow by design. Perfect for first-time guests.</p>
+                </div>
+            </div>
+
+            <!-- Ritual 4: Quiet Sanctuary -->
+            <div class="ritual-card p-8 md:p-10 reveal flex flex-col justify-between" style="transition-delay: 100ms;">
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-light mb-1">Quiet Sanctuary</h3>
+                        <p class="text-amber-600 text-[9px] uppercase tracking-widest">Nervous System Recovery</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="step-tag">Silent Sauna</span>
+                        <span class="step-tag">Cold Reset</span>
+                        <span class="step-tag">Salt Room</span>
+                    </div>
+                    <p class="text-stone-500 text-sm italic font-light leading-relaxed">No conversation. No rushing. Let your body recalibrate.</p>
+                </div>
+            </div>
+
+            <!-- Ritual 5: Relaxation & Renewal -->
+            <div class="ritual-card p-8 md:p-10 reveal flex flex-col justify-between" style="transition-delay: 200ms;">
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-light mb-1">Relaxation & Renewal</h3>
+                        <p class="text-amber-600 text-[9px] uppercase tracking-widest">Full-Body Renewal</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="step-tag">Aromatic Steam</span>
+                        <span class="step-tag">Reset Massage</span>
+                        <span class="step-tag">Hydrotherapy</span>
+                    </div>
+                    <p class="text-stone-500 text-sm italic font-light leading-relaxed">Creates a deep state of calm and prepares the body for relaxation.</p>
+                </div>
+            </div>
+
+            <!-- Ritual 6: Radiance Ritual -->
+            <div class="ritual-card p-8 md:p-10 reveal flex flex-col justify-between" style="transition-delay: 300ms;">
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-light mb-1">Radiance Ritual</h3>
+                        <p class="text-amber-600 text-[9px] uppercase tracking-widest">Korean Body Scrub</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="step-tag">Heated Bed</span>
+                        <span class="step-tag">Body Scrub</span>
+                        <span class="step-tag">Hydration Wrap</span>
+                    </div>
+                    <p class="text-stone-500 text-sm italic font-light leading-relaxed">Exfoliate, smooth, and nourish. Leaves the body renewed and glowing.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Detailed Philosophy -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center reveal">
+            <div class="w-16 h-[1px] bg-amber-600 mx-auto mb-10"></div>
+            <h2 class="text-4xl font-light italic mb-8">Guided by Global Traditions</h2>
+            <p class="text-stone-500 font-light leading-loose text-lg italic">
+                From the thermal heat of a Russian Banya to the mineral-rich silence of a Himalayan Salt Room, our rituals are designed to honor the natural intelligence of your body. We invite you to move with intention, cool with courage, and rest with gratitude.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-white py-20 px-8 text-center">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-2xl tracking-[0.4em] font-light mb-4">FUSION</div>
+            <p class="text-[9px] uppercase tracking-[0.3em] text-stone-500 mb-12">Wellness is a journey, not a destination.</p>
+            
+            <!-- Link Matrix -->
+            <div class="flex flex-wrap justify-center gap-x-8 md:gap-x-12 gap-y-6 text-[10px] tracking-widest uppercase text-stone-400 mb-16">
+                <a href="https://fusionsparesort.com" target="_blank" class="hover:text-white transition-colors">Website</a>
+                <a href="https://www.instagram.com/fusionsparesort/" target="_blank" class="hover:text-amber-600 transition-colors">Instagram</a>
+                <a href="https://www.facebook.com/FusionSpaResort" target="_blank" class="hover:text-amber-600 transition-colors">Facebook</a>
+                <a href="https://fusionspa.try.be/" target="_blank" class="hover:text-white transition-colors">Book & Info</a>
+            </div>
+
+            <div class="text-stone-600 text-[9px] tracking-widest">
+                © FUSION SPA & RESORT · ALL RIGHTS RESERVED
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
